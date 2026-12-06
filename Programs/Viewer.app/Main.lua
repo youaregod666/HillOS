@@ -235,7 +235,7 @@ else
 	loadImage()
 end
 
-if system.BranchName_ == "dev_littlevally" then
+if system.BranchName_ == "rev_littlevally" then
 else
 	-- Branch Error
 	window:remove()
