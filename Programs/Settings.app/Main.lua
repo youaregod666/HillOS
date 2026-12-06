@@ -150,7 +150,7 @@ end
 window:resize(window.width, window.height)
 selectModule(modulesLayout.children[1])
 
-if system.BranchName_ == "dev_littlevally" then
+if system.BranchName_ == "rev_littlevally" then
 else
 	-- Branch Error
 	window:remove()
